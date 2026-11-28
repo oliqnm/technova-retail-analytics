@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Bracelet d'activité Band,Objets connectés,69,25
+2,Casque à réduction de bruit,Audio,299,140
+3,Chargeur rapide 65W,Accessoires,39,12
+4,Coque de protection,Accessoires,25,6
+5,Enceinte connectée Home,Audio,129,60
+6,Montre connectée Fit,Objets connectés,249,120
+7,Ordinateur portable Air 13,Ordinateurs,899,640
+8,Ordinateur portable Pro 15,Ordinateurs,1299,980
+9,PC de bureau Station,Ordinateurs,1099,860
+10,Smartphone Nova Lite,Smartphones,429,300
+11,Smartphone Nova X,Smartphones,999,700
+12,Souris ergonomique,Accessoires,59,22
+13,Tablette Tab 11,Tablettes,549,360
+14,Tablette Tab Mini,Tablettes,349,230
+15,Écouteurs sans fil Buds,Audio,149,55
