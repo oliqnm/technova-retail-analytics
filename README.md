@@ -64,25 +64,3 @@ pip install pandas matplotlib
 python notebooks/01_cleaning_and_analysis.py
 ```
 
----
-# Post LinkedIn (à adapter)
-J'ai analysé 2 ans de ventes d'un distributeur tech fictif multicanal (7 400 commandes) avec Python, SQL et Power BI. Ce que j'en retiens :
-
-📊 Le chiffre d'affaires ne dit pas où se crée la valeur : ordinateurs et smartphones font 50 % du CA mais seulement 30 % de la marge. Accessoires, audio et objets connectés font 37 % du CA pour 59 % de la marge.
-
-🏷️ Les remises érodent la rentabilité : 40 % de marge sans remise, 21 % avec 25 % de remise.
-
-🧹 Côté données : encodage, doublons, catégories en double à cause d'espaces invisibles, remises manquantes et retours codés en quantités négatives.
-
-✅ Mes recommandations : plafonner les remises sur les produits à faible marge, pousser la vente additionnelle d'accessoires, revoir le pricing de deux produits.
-
-📈 Un dashboard Power BI en 3 pages : vue d'ensemble, rentabilité, retours.
-
-Stack : Python (pandas), SQL (CTE, fonctions de fenêtre), Power BI (modèle en étoile, DAX).
-🔗 Code et rapport : [lien GitHub]
-
-#DataAnalytics #PowerBI #SQL #Python #BusinessIntelligence #Retail
-
----
-# Ligne pour le CV
-**TechNova Retail Analytics** | Python, SQL, Power BI, DAX : nettoyage de 7 400 lignes de ventes, modèle en étoile, dashboard 3 pages, identification de leviers de marge (remises, mix produit) avec recommandations métier.
